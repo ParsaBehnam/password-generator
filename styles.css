@@ -79,11 +79,12 @@ p{
 #input-section {
     padding-left: 60px;
     margin-top: 70px;
+    display: flex;
 }
 
 .field {
     width: 215px;
-    height: 30px;
+    height: 35px;
     margin-right: 30px;
     font-family: "Inter", sans-serif;
     font-size: 16px;
@@ -91,4 +92,7 @@ p{
     color: #55F991;
     border: none;
     border-radius: 6px;
+    text-align: center;
+    padding-top: 2px;
+    
 }
